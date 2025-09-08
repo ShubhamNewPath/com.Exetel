@@ -1,0 +1,22 @@
+# choose environment: local OR browserstack
+executionEnv: local   # 👈 change this to "browserstack" when needed
+
+local:
+  - deviceName: "emulator-5554"
+    platformVersion: "14.0"
+    platformName: "Android"
+    udid: "emulator-5554"
+    appPath: "C:\\Build\\Exetel\\Exetel-dev-0409.apk"
+    automationName: "UiAutomator2"
+    systemPort: "8200"
+
+browserstack:
+  - deviceName: "Samsung Galaxy S22"
+    osVersion: "12.0"
+    platformName: "Android"
+    appUrl: "bs://<app-id>"
+
+  - deviceName: "Google Pixel 6"
+    osVersion: "12.0"
+    platformName: "Android"
+    appUrl: "bs://<app-id>"
